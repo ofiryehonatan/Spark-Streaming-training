@@ -1,6 +1,3 @@
-Click the copy button on this block:
-
-`````markdown
 # Spark Streaming Training
 
 Two exercises with Apache Kafka and Spark Structured Streaming, for the course *Introduction to Big Data*.
@@ -86,13 +83,3 @@ If Java is installed in a different folder, change `JAVA_HOME` in the first code
 - Exercise 1 is based on the [course example](https://github.com/ransilberman/pyspark-streaming-jupyter-tutorial/tree/main/simple_streaming_example) by Ran Silberman
 - Live data: [Wikimedia recent changes stream](https://stream.wikimedia.org/v2/stream/recentchange)
 - Dataset: [Electric Vehicle Population](https://www.kaggle.com/datasets/willianoliveiragibin/electric-vehicle-population) on Kaggle
-`````
-
-**To paste it on GitHub:**
-
-1. Open your repository. If it already has a README, click `README.md`, then the **pencil icon**. If not, choose **Add file → Create new file** and name it `README.md`.
-2. Delete any text already there and paste with **Ctrl+V**.
-3. Click **Preview** to check that the tables look right.
-4. Click **Commit changes**.
-
-If you paste it this way, you don't need to upload `README.md` from the folder. You still need to upload the other four files.
